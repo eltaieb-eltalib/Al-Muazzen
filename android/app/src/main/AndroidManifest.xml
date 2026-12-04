@@ -9,10 +9,6 @@
 
     <!-- الموقع التقريبي — لحساب المواقيت والقبلة للمدينة الحالية (اختياري) -->
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
-    <!-- الموقع الدقيق — فقط عندما يفعّل المستخدم GPS بنفسه من الإعدادات.
-         Foreground only: لا يوجد أي إذن موقع في الخلفية
-         (ACCESS_BACKGROUND_LOCATION is intentionally NOT requested). -->
-    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
 
     <!-- إظهار تنبيه دخول وقت الصلاة (Android 13+ — يُطلب من المستخدم وقت التشغيل) -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
